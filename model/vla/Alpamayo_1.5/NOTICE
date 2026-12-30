@@ -1,0 +1,14 @@
+FlashRT
+Copyright 2026 Liang Su and the FlashRT contributors
+
+Project repository: https://github.com/flashrt-project/FlashRT
+
+Components derived from or incorporating third-party open-source projects are
+subject to their applicable licenses and attribution notices.
+
+This NOTICE is informational and does not modify the Apache License, Version
+2.0.
+
+AutoDRRT.Infer is a modified distribution of the project identified above.
+Changes include Python and native API renaming, build and packaging updates,
+Thor trajectory inference, asynchronous execution, and benchmark tooling.

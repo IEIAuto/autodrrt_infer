@@ -1,0 +1,3 @@
+torch==2.12.0a0+5aff3928d8.nv26.5.50603568
+torchvision==0.27.0a0+6214cb20.nv26.5.50603568
+triton==3.7.0+gitb4e20bb.nv26.5
