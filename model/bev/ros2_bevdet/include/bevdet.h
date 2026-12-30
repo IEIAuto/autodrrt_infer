@@ -9,6 +9,7 @@
 #include <Eigen/Core>
 #include <Eigen/Geometry>
 
+
 #include "common.h"
 #include "postprocess.h"
 #include "preprocess.h"
@@ -42,6 +43,7 @@ class Logger : public nvinfer1::ILogger {
     }
     std::cerr << msg << std::endl;
   }
+
   Severity reportable_severity;
 };
 

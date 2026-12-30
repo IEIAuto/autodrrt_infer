@@ -133,14 +133,3 @@ data/sunrgbd/OFFICIAL_SUNRGBD/
 
 # Waymo evaluation
 mmdet3d/core/evaluation/waymo_utils/compute_detection_metrics_main
-deploy_out/data_infos/
-
-*.onnx
-
-tools/export/test_onnx.py
-
-results/
-
-tools/export/quant_bevdet.py
-tools/export/test_bevdet_one.py
-tools/export/calib_dataset.py

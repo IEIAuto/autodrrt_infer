@@ -37,7 +37,6 @@ class CBGSDataset(object):
             list[dict]: List of annotations after class sampling.
         """
         class_sample_idxs = {cat_id: [] for cat_id in self.cat2id.values()}
-
         for idx in range(len(self.dataset)):
             sample_cat_ids = self.dataset.get_cat_ids(idx)
             for cat_id in sample_cat_ids:
@@ -52,7 +51,6 @@ class CBGSDataset(object):
         sample_indices = []
 
         frac = 1.0 / len(self.CLASSES)
-
         ratios = [frac / v for v in class_distribution.values()]
         for cls_inds, ratio in zip(list(class_sample_idxs.values()), ratios):
             sample_indices += np.random.choice(cls_inds,

@@ -22,7 +22,7 @@ from mmseg.core import DistEvalHook as MMSEG_DistEvalHook
 from mmseg.core import EvalHook as MMSEG_EvalHook
 from mmseg.datasets import build_dataloader as build_mmseg_dataloader
 from mmseg.utils import get_root_logger as get_mmseg_root_logger
-
+from apex.contrib.sparsity import ASP
 
 def init_random_seed(seed=None, device='cuda'):
     """Initialize random seed.
@@ -234,6 +234,8 @@ def train_detector(model,
 
     # build runner
     optimizer = build_optimizer(model, cfg.optimizer)
+    
+    ASP.prune_trained_model(model, optimizer)
 
     if 'runner' not in cfg:
         cfg.runner = {
