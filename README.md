@@ -28,7 +28,7 @@ model/
     └── README.md           # BEV usage notes
 ```
 
-The original perception notes are available at [`model/README_perception.md`](model/README_perception.md). The Alpamayo package has its own detailed guide at [`model/vla/Alpamayo_1.5/README.md`](model/vla/Alpamayo_1.5/README.md).
+The Alpamayo package has its own detailed guide at [`model/vla/Alpamayo_1.5/README.md`](model/vla/Alpamayo_1.5/README.md).
 
 ## Requirements
 
@@ -144,13 +144,7 @@ ros2 launch ros2_bevformer bevformer.launch.xml
 ```
 
 For exact conversion commands, parameter names, and input formats, follow the README files, configuration files, and scripts inside each module.
-## Repository status
 
-This README describes the current repository snapshot. Some directories contain generated build files, cached artifacts, or nested third-party projects. Check the component-specific documentation before packaging or deploying them.
-
-## License
-
-Please follow the license files included with each component. In particular, review the license inside `model/vla/Alpamayo_1.5/` before redistribution.
 
 
 
