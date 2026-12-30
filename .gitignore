@@ -15,3 +15,20 @@ log/
 .idea/
 *.swp
 .DS_Store
+# Build outputs and generated artifacts
+**/build/
+**/dist/
+**/deploy_out/
+**/__pycache__/
+**/*.pyc
+*.onnx
+*.engine
+*.trt
+*.bin
+*.out
+# Large generated media and fonts
+**/*.gif
+**/*.ttf
+# Local editor files
+.vscode/
+.idea/
