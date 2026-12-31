@@ -1,5 +1,7 @@
 ﻿# AutoDRRT Infer
 
+本仓库为 [AutoDRRT](https://github.com/IEIAuto/AutoDRRT) 的子仓库。
+
 [English](README.md) | 中文
 
 AutoDRRT Infer 是面向自动驾驶感知和规划的推理模型集合。当前版本把可用模型统一放在 `model/` 目录下，包含 Alpamayo 1.5 VLA 推理包以及 BEV 感知组件。

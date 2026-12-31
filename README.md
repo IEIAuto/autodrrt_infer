@@ -1,5 +1,7 @@
 ﻿# AutoDRRT Infer
 
+This repository is a sub-repository of [AutoDRRT](https://github.com/IEIAuto/AutoDRRT).
+
 [中文说明](README_zh-CN.md) | English
 
 AutoDRRT Infer is an inference model collection for autonomous-driving perception and planning. This repository currently organizes the available models under `model/` and includes the Alpamayo 1.5 VLA package together with BEV perception components.
