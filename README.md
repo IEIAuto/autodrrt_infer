@@ -1,5 +1,7 @@
 ﻿# AutoDRRT Infer
 
+This repository is a sub-repository of [AutoDRRT](https://github.com/IEIAuto/AutoDRRT).
+
 [中文说明](README_zh-CN.md) | English
 
 AutoDRRT Infer is an inference model collection for autonomous-driving perception and planning. This repository currently organizes the available models under `model/` and includes the Alpamayo 1.5 VLA package together with BEV perception components.
@@ -145,8 +147,6 @@ ros2 launch ros2_bevformer bevformer.launch.xml
 
 For exact conversion commands, parameter names, and input formats, follow the README files, configuration files, and scripts inside each module.
 
+## License
 
-
-
-
-
+Original code in this repository is licensed under the [Apache License 2.0](LICENSE). Third-party components and model weights are subject to their respective licenses.

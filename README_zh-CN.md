@@ -1,5 +1,7 @@
 ﻿# AutoDRRT Infer
 
+本仓库是 [AutoDRRT](https://github.com/IEIAuto/AutoDRRT) 的子仓库。
+
 [English](README.md) | 中文
 
 AutoDRRT Infer 是面向自动驾驶感知和规划的推理模型集合。当前版本把可用模型统一放在 `model/` 目录下，包含 Alpamayo 1.5 VLA 推理包以及 BEV 感知组件。
@@ -146,4 +148,6 @@ ros2 launch ros2_bevformer bevformer.launch.xml
 
 具体模型转换命令、参数名称和输入数据格式，请以对应子目录中的 README、配置文件和脚本为准。
 
+## 许可证
 
+本仓库的原创代码采用 [Apache License 2.0](LICENSE)。第三方组件和模型权重遵循各自的许可条款。
